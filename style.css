@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #153677, #4e085f);
+  padding: 10px;
+}
+.toDo {
+  background-color: aliceblue;
+  width: 100%;
+  max-width: 540px;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+.toDo h2 {
+  display: flex;
+  font-size: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  background: #edeef0;
+  justify-content: space-between;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+input {
+  border: none;
+  flex: 1;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-weight: 20px;
+}
+button {
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  padding: 16px 50px;
+  background-color: tomato;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  color: aliceblue;
+}
+ul li {
+  list-style-type: none;
+  padding: 12px 8px 12px 50px;
+  font-size: 17px;
+  user-select: none;
+  position: relative;
+}
+ul li::before{
+content: '';
+ width: 28px;
+ height: 28px;
+ position: absolute;
+ background-image: url(asset/radio.png);
+ background-size: cover;
+ background-position: center;
+ border-radius: 50%;
+ top: 12px;
+ left: 8px;
+}
+ul li.checked{
+    text-decoration: line-through;
+}
+ul li.checked::before {
+background-image: url(asset/check-button.png);
+}
+ul li .btn-delete{
+    right: 0;
+    cursor: pointer;
+    position: absolute;
+    line-height: 40px;
+    top: 5px;
+    width: 40px;
+    color: #555;
+    font-size: 22px;
+    text-align: center;
+    height: 40px; 
+    border-radius: 50%;
+}
+
+ul li .btn-edit{
+    right: 45px;
+    cursor: pointer;
+    position: absolute;
+    line-height: 40px;
+    top: 5px;
+    width: 40px;
+    color: #555;
+    font-size: 22px;
+    text-align: center;
+    height: 40px; 
+    border-radius: 50%;
+}
+
+
+.btn-delete:hover{
+    background-color: #edeef0;
+}.btn-edit:hover{
+    background-color: #edeef0;
+}
